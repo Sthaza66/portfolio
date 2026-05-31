@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Thabiso Masia's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">Thabiso<span> Masia</span></a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="gradient-button">Get In Touch</a>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm <span>Thabiso</span></h1>
+            <h3>I am a <span>WebDeveloper</span>| <span>GameDeveloper</span> | <span>MobileDeveloper</span></h3>
+            <p>Im a passionate self-taught developer and creator focused on building modern digital experiences.</p>
+
+            <!-- Social icons now under the paragraph -->
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/thabiso-masia-95298b384" target="_blank"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/Sthaza66" target="_blank"><i class="bx bxl-github"></i></a>
+                <a href="https://www.youtube.com/@gamedev-666" target="_blank"><i class="bx bxl-youtube"></i></a>
+            </div>
+
+            <!-- All buttons together under social icons -->
+            <div class="button-group">
+                <a href="#contact" class="gradient-button">Hire Me</a>
+                <a href="./assets/Thabiso_Masia_Resume.pdf" class="gradient-button"     download="Thabiso_Masia_Resume.pdf"
+    id="download-cv-btn">Download CV</a>
+                <a href="#projects" class="gradient-button">View My Work</a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <img src="profile_512x512.png" alt="Thabiso Masia">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+     <div class="about-img">
+        <img src="fullstack.png" alt="Thabiso Masia">
+     </div>
+     <div class="about-content">
+        <h2>About <span>Me</span></h2>
+        <p>I’m a passionate self-taught developer and creator focused on building modern digital experiences, trading technologies, and innovative mobile applications. I enjoy turning ideas into real-world projects using technologies like React, JavaScript, Kotlin, Python, and Firebase. From developing AI-powered tools and trading bots to creating interactive websites and mobile apps, I’m always exploring new ways to combine creativity with technology. I’m driven by continuous learning, problem-solving, and the goal of building impactful solutions that help people while pushing my skills to the next level.</p>
+        
+     </div>
+    </section>
+    <section class="services" id="services">
+        <h2 class="heading">Services</h2>
+
+        <div class="services-container">
+            <div class="service-box">
+                <div class="service-info">
+                    <i class='bx bxs-game'></i>
+                    <h3>Game Development</h3>
+                    <p>Creating immersive gaming experiences using Unity , with a focus on engaging gameplay and stunning visuals.</p> 
+                </div>
+            </div>
+                        <div class="service-box">
+                <div class="service-info">
+                    <i class='bx bxs-layout'></i>
+                    <h3>Frontend Development</h3>
+                    <p>Crafting responsive and visually appealing user interfaces using React, JavaScript, and modern web technologies.</p> 
+                </div>
+            </div>
+                        <div class="service-box">
+                <div class="service-info">
+                    <i class='bx bxs-server'></i>
+                    <h3>Backend Development</h3>
+                    <p>Building robust and scalable backend systems using modern technologies and best practices.</p> 
+                </div>
+            </div>
+        </div>
+    </services>
+
+    <section class="projects" id="projects">
+        <h2 class="heading">Projects</h2>
+
+              <div class="project-card">
+                <img src="./project/Sthazabot.png" alt="">
+                <h3>Automation</h3>
+                
+                <p>Sthazabot is a business website built to showcase and sell automation solutions, 
+                    helping individuals and businesses streamline tasks, improve efficiency, 
+                    and save time through custom software tools.</p>
+
+
+                <a href="https://www.sthazabot.store" class="gradient-button" target="_blank">Review Project</a>
+                 
+            </div>
+              <div class="project-card">
+                <img src="./project/CoinstoDollar.png">
+                <h3>Rewards Game</h3>
+                
+                <p>A complete Unity game that represents a significant milestone in my growth as a developer, 
+                    showcasing more advanced systems, polished gameplay,
+                     and a production-focused approach.</p>
+
+
+                <a href="https://braindevs.itch.io/coinstodollar" class="gradient-button" target="_blank">Review Project</a>
+                 
+            </div>
+              <div class="project-card">
+                <img src="./project/GameDev.png">
+                <h3>Unity Games Prototypes</h3>
+                
+                <p>Early Unity projects and prototypes that helped shape my development skills,
+                     demonstrating steady improvement in gameplay programming, design,
+                      and problem-solving.</p>
+
+
+                <a href="https://lyricaldemon.itch.io" class="gradient-button" target="_blank">Review Project</a>
+                 
+            </div>
+              <div class="project-card">
+                <img src="./project/Mjolotime.png">
+                <h3>Dating App</h3>
+                
+                <p>A dating app prototype built with Android Studio to help local people connect, meet,
+                     and build meaningful relationships within their community.</p>
+
+
+                <a href="https://braindevs.itch.io/mjolotime" class="gradient-button" target="_blank">Review Project</a>
+                 
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form action="#" id="contact-form">
+            <div class="input-group">
+                <div class="input-box">
+                    <input type="text"
+                    name="name"
+                    placeholder="Full Name"
+                    id="editText
+                "
+                    >
+                    <input type="email" placeholder="Email" name="email" >
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Phone number">
+                    <input type="text" placeholder="Subject" name="title">
+                </div>
+
+            </div>
+
+            <div class="input-group-2">
+                <textarea name="message" id="" placeholder="Your Message" cols="30" rows="10" ></textarea>
+                <input type="submit" value="Send Message" class="gradient-button">
+
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/thabiso-masia-95298b384" target="_blank"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/Sthaza66" target="_blank"><i class="bx bxl-github"></i></a>
+                <a href="https://www.youtube.com/@gamedev-666" target="_blank"><i class="bx bxl-youtube"></i></a>
+            </div>
+
+        <ul class="list">
+            <li>
+                <a href="#">FAQ</a>
+            </li>
+              <li>
+                <a href="#services">Services</a>
+            </li>
+                          <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+        </ul>
+
+        <p class="copyright">
+         &copy;   Thabiso Masia | All rights Reserved
+        </p>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
